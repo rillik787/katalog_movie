@@ -9,7 +9,7 @@ while True:
     print("4. Топ по десятилетию")
     print("0. Выход")
 
-    choice = input("Выбери действие: ")
+    choice = input("ВВОД ДЕЙСТВИЯ: ")
 
     if choice == '1':
         title = input("Название: ")
