@@ -24,6 +24,11 @@ while True:
     elif user_input == '3':
         for m in movies:
             print(f"ID:{m['id']} | Название: {m['title']} | Год:{m['year']}")
+    elif user_input == '4':
+        start = int(input("Начало десятилетия (например, 1990): "))
+        for m in movies:
+            if start <= m['year'] <= start + 9:
+                print(f"{m['year']} - {m['title']}")
     elif user_input == '0':
         print("Программа завершена. До свидания!")
         break
