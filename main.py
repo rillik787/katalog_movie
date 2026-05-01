@@ -22,5 +22,7 @@ while True:
         movies = [m for m in movies if m["id"] != del_id]
         print("Удалено!")
     elif choice == '0':
-        print("Выход...")
+        print("Всего доброго! Завершаем работу...")
         break
+    else:
+        print("Ошибка! Введи цифру от 0 до 4.")
