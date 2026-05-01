@@ -8,7 +8,13 @@ while True:
     print("3. Показать все")
     print("4. Топ по десятилетию")
     print("0. Выход")
+
     choice = input("Выбери действие: ")
 
-    if choice == '0':
+    if choice == '2':
+        del_id = int(input("Введи ID для удаления: "))
+        movies = [m for m in movies if m["id"] != del_id]
+        print("Удалено!")
+    elif choice == '0':
+        print("Выход...")
         break
