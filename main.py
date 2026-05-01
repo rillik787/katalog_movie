@@ -8,7 +8,15 @@ while True:
     print("3. Показать все")
     print("4. Топ по десятилетию")
     print("0. Выход")
+
     choice = input("Выбери действие: ")
 
-    if choice == '0':
+    if choice == '1':
+        title = input("Название: ")
+        year = int(input("Год: "))
+        movies.append({"id": current_id, "title": title, "year": year})
+        current_id += 1
+        print("Добавлено!")
+    elif choice == '0':
+        print("Выход...")
         break
