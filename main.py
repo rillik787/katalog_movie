@@ -8,7 +8,14 @@ while True:
     print("3. Показать все")
     print("4. Топ по десятилетию")
     print("0. Выход")
+
     choice = input("Выбери действие: ")
 
-    if choice == '0':
+    if choice == '4':
+        start = int(input("Начало десятилетия (например, 1990): "))
+        for m in movies:
+            if start <= m['year'] <= start + 9:
+                print(f"{m['year']} - {m['title']}")
+    elif choice == '0':
+        print("Выход...")
         break
